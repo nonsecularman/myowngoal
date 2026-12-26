@@ -1,5 +1,8 @@
 {
-  "version": 2,
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "echo 'Skipping backend install on Vercel'",
+  "buildCommand": "echo 'Deploying static frontend from public/'",
   "outputDirectory": "public",
   "rewrites": [
     {
