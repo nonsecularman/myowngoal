@@ -6,7 +6,7 @@
  *   Set HEROKU_BACKEND_URL to your Heroku URL (e.g. https://api.whisperselling.xyz or https://your-app.herokuapp.com).
  */
 window.WHISPER_CONFIG = {
-  HEROKU_BACKEND_URL: "https://www.whisperselling.xyz",
+  HEROKU_BACKEND_URL: "https://myowngoal.onrender.com/",
 
   ICE_SERVERS: [
     { urls: "stun:stun.l.google.com:19302" },
